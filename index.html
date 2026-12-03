@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Le jeu de Maxym Dairain - Objectif Console </title>
 <link rel="stylesheet" href="css/style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#6e3cc8">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Objectif Console">
 </head><body>
 <h1>🎮 Le jeu de Maxym Dairain - Objectif Console</h1>
 <div id="top"><span>💶 <b id="m">0,00</b> €</span><span>💪 <b id="c">0,50</b> €/action</span><span>⏱ <b id="s">0,00</b> €/s</span><span id="hp">❤️❤️❤️</span><span id="clk">☀️ Jour 1 · 07h</span></div>
@@ -17,6 +24,7 @@
 <div id="start"><h2>🎮 Objectif Console </h2><div>Quelle somme veux-tu économiser pour la nouvelle console ?<br><span style="font-size:13px">Une console coûte environ 450 €.</span></div><div class="pre"><button data-v="60">60 € (un jeu)</button><button data-v="150">150 €</button><button data-v="450">450 € (la console)</button><button data-v="600">600 €</button></div><div><input id="goalIn" type="number" inputmode="numeric" min="20" max="100000" value="450"> €</div><button id="go" style="font-size:20px;padding:14px 30px">▶ Jouer</button></div>
 <div id="win"><div>🎉 Tu as acheté la nouvelle console !<br>Bravo !</div><button onclick="location.reload()">Rejouer</button></div>
 <div id="jail"></div><div id="cell"></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/three.min.js"></script>
 <script src="js/jeu.js"></script>
+<script>if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");</script>
 </body></html>
