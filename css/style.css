@@ -60,3 +60,7 @@ button:disabled{opacity:.35}
 #cell{display:none;position:fixed;inset:0;background:#15151c;align-items:center;justify-content:center;flex-direction:column;font-size:20px;text-align:center;padding:24px;z-index:12;gap:14px}
 #cell .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 #cell button{text-align:center;padding:14px 18px;font-size:18px}
+/* PC uniquement (souris + grand écran) : fenêtre de jeu agrandie, tenant dans la hauteur de l'écran */
+@media (hover:hover) and (pointer:fine) and (min-width:800px){
+#w,#bar{max-width:min(1100px,calc((100vh - 170px)/.72))}
+}
