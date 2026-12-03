@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Le jeu de Maxym Dairain - Objectif Console </title>
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<h1>🎮 Le jeu de Maxym Dairain - Objectif Console</h1>
+<div id="top"><span>💶 <b id="m">0,00</b> €</span><span>💪 <b id="c">0,50</b> €/action</span><span>⏱ <b id="s">0,00</b> €/s</span><span id="hp">❤️❤️❤️</span><span id="clk">☀️ Jour 1 · 07h</span></div>
+<div id="w"></div>
+<div id="bar"><div id="fill"></div></div>
+<div id="hint"></div>
+<div id="ctl">
+ <div id="pad"><span></span><button data-k="up">⬆️</button><span></span><button data-k="left">⬅️</button><button data-k="down">⬇️</button><button data-k="right">➡️</button></div>
+ <button id="act">ACTION</button>
+</div>
+<div style="font-size:13px;margin-bottom:6px;text-align:center;max-width:520px">Déplace-toi (boutons, flèches ou ZQSD) et appuie sur ACTION (ou espace) : 🌿 cueille l'herbe, 🧹 aspire la poussière du salon, 🐕 promène le chien, 👵 aide mamie à traverser la route (une voiture la renversera : porte-la, fonce sur une voiture pour monter dedans, puis suis les flèches jaunes jusqu'à l'hôpital 🏥 pour 100 € !), 🤝 échange des services avec les voisins sur la place (à l'est). Dépense ton argent au magasin 🏪. Attention aux voitures 🚗  : elles ne s'arrêtent pas, te projettent en l'air et te coûtent un cœur ❤️ et 2 € ! Traverse entre deux voitures. Tu reçois aussi 10 € d'argent de poche chaque semaine. Objectif : la console (<span id="g"></span> €).</div>
+<div id="shop"></div>
+<div id='pd' onclick='if(event.target===this)pdLeave()'><button id='pdX' onclick='pdLeave()'>✖ Partir</button><div id='pdBox'></div></div>
+<div id="start"><h2>🎮 Objectif Console </h2><div>Quelle somme veux-tu économiser pour la nouvelle console ?<br><span style="font-size:13px">Une console coûte environ 450 €.</span></div><div class="pre"><button data-v="60">60 € (un jeu)</button><button data-v="150">150 €</button><button data-v="450">450 € (la console)</button><button data-v="600">600 €</button></div><div><input id="goalIn" type="number" inputmode="numeric" min="20" max="100000" value="450"> €</div><button id="go" style="font-size:20px;padding:14px 30px">▶ Jouer</button></div>
+<div id="win"><div>🎉 Tu as acheté la nouvelle console !<br>Bravo !</div><button onclick="location.reload()">Rejouer</button></div>
+<div id="jail"></div><div id="cell"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/jeu.js"></script>
+</body></html>
