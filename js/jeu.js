@@ -581,7 +581,7 @@ const h=onPC?hintText().replace(/ACTION/g,'ESPACE'):hintText();if(h!==hint.textC
 coins.forEach(c=>{c.m.position.y+=c.v*dt;c.v-=4*dt;c.a-=dt*.9;c.m.material.opacity=Math.max(0,c.a);c.m.rotation.z+=dt*8;if(c.a<=0)scene.remove(c.m)});
 coins=coins.filter(c=>c.a>0);
 const want=tmp.set(P.position.x,drive?15:11,P.position.z+(drive?17:13));
-cam.position.lerp(want,Math.min(1,dt*5));cam.lookAt(P.position.x,1,P.position.z);
+cam.position.lerp(want,Math.min(1,dt*5));cam.lookAt(P.position.x,4,P.position.z);
 updNature(dt,mv);R.render(scene,cam);requestAnimationFrame(loop)}
 
 /* ---------- dilemme du prisonnier itéré ---------- */
